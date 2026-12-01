@@ -55,8 +55,6 @@
     <PackageReference Include="GroupDocs.Assembly" Version="$(GroupDocsAssembly)" />
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="$(MicrosoftExtensionsHosting)" />
     <PackageReference Include="ModelContextProtocol" Version="$(ModelContextProtocol)" />
-    <!-- Overrides the engine's vulnerable transitive 9.0.0; see build/dependencies.props. -->
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="$(SystemSecurityCryptographyPkcs)" />
   </ItemGroup>
 
   <ItemGroup>

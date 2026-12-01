@@ -38,7 +38,7 @@ Pulls the latest stable release on every invocation. To pin a version (recommend
 configs and CI), append `@<version>`:
 
 ```bash
-dnx GroupDocs.Assembly.Mcp@26.11.0 --yes
+dnx GroupDocs.Assembly.Mcp@26.12.0 --yes
 ```
 
 The server reads templates and data from `GROUPDOCS_MCP_STORAGE_PATH` (default: the current
