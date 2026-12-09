@@ -1,5 +1,7 @@
 # GroupDocs.Assembly MCP Server
 
+**[Product page](https://products.groupdocs.com/assembly/mcp/)** · [Documentation](https://docs.groupdocs.com/assembly/mcp/) · [Source](https://github.com/groupdocs-assembly/GroupDocs.Assembly.Mcp)
+
 Generate Word, Excel, PowerPoint, PDF and e-mail documents from templates and data with Claude,
 Cursor, GitHub Copilot and any other MCP client — fill a template's `<<[field]>>`, `<<foreach>>`,
 table, chart, image and barcode tags with JSON, XML, CSV or spreadsheet data, one document or one per
@@ -42,6 +44,6 @@ Without a licence every tool works; generated documents start with an "Evaluatio
 workbooks gain an extra worksheet, and e-mail messages keep only their plain-text body. The image
 includes libgdiplus and fonts, so presentation templates and PDF output work out of the box.
 
-- Tags: `latest` + an immutable version tag per release matching NuGet (e.g. `26.11.0`).
+- Tags: `latest` + an immutable version tag per release matching NuGet (e.g. `26.12.1`).
 - Source and docs: https://github.com/groupdocs-assembly/GroupDocs.Assembly.Mcp
 - NuGet (`dnx GroupDocs.Assembly.Mcp --yes`): https://www.nuget.org/packages/GroupDocs.Assembly.Mcp

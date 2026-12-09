@@ -4,7 +4,7 @@ MCP server for GroupDocs.Assembly — generate Word, Excel, PowerPoint, PDF and 
 
 ## Install
 
-- dnx (recommended): dnx GroupDocs.Assembly.Mcp --yes   (pin: GroupDocs.Assembly.Mcp@26.12.0)
+- dnx (recommended): dnx GroupDocs.Assembly.Mcp --yes   (pin: GroupDocs.Assembly.Mcp@26.12.1)
 - Docker: docker run --rm -i -v "$(pwd)/documents:/data" ghcr.io/groupdocs-assembly/assembly-net-mcp:latest   (Linux hosts: add --user "$(id -u):$(id -g)")
 - Global tool: dotnet tool install -g GroupDocs.Assembly.Mcp   then   groupdocs-assembly-mcp
 - Client key: groupdocs-assembly · MCP Registry: io.github.groupdocs-assembly/groupdocs-assembly-mcp
@@ -53,6 +53,8 @@ Presentation templates need libgdiplus on Linux and macOS; Linux needs libfontco
 
 ## Links
 
+- Product page: https://products.groupdocs.com/assembly/mcp/
+- Documentation: https://docs.groupdocs.com/assembly/mcp/ (Markdown: https://docs.groupdocs.com/assembly/mcp.md)
 - Source: https://github.com/groupdocs-assembly/GroupDocs.Assembly.Mcp
 - Tests and how-to guides: https://github.com/groupdocs-assembly/GroupDocs.Assembly.Mcp.Tests
 - NuGet: https://www.nuget.org/packages/GroupDocs.Assembly.Mcp

@@ -4,5 +4,8 @@ contact_links:
     url: https://github.com/groupdocs-assembly/GroupDocs.Assembly.Mcp/security/advisories/new
     about: Please report vulnerabilities privately — not as public issues. See SECURITY.md.
   - name: GroupDocs support forum
-    url: https://forum.groupdocs.com/
+    url: https://forum.groupdocs.com/c/assembly/
     about: Questions about the underlying GroupDocs.Assembly engine, licensing, or purchases.
+  - name: Documentation
+    url: https://docs.groupdocs.com/assembly/mcp/
+    about: Install guides, the tools reference, use cases and troubleshooting.

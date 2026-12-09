@@ -8,6 +8,8 @@
   "ghcrImage": "ghcr.io/groupdocs-assembly/assembly-net-mcp",
   "dockerHubImage": "groupdocs/assembly-net-mcp",
   "testsRepo": "groupdocs-assembly/GroupDocs.Assembly.Mcp.Tests",
+  "sourceUrl": "https://github.com/groupdocs-assembly/GroupDocs.Assembly.Mcp",
+  "defaultBranch": "main",
   "command": "dnx",
   "args": ["GroupDocs.Assembly.Mcp", "--yes"],
   "env": {
